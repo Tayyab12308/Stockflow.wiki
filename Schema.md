@@ -1,5 +1,5 @@
 # Users
-***
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -14,7 +14,7 @@
 
 
 # Company
-***
+
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not_null, indexed, primary key |
@@ -23,8 +23,8 @@
 | created_at    | timedate  | not null                       |
 | updated_at    | timedate  | not null                       |
 
-Watchlist
-***
+# Watchlist
+
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | id          | integer   | not null, indexed |
@@ -33,8 +33,8 @@ Watchlist
 | created_at  | timedate  | not null          |
 | updated_at  | timedate  | not null          |
 
-Transactions
-***
+# Transactions
+
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
 | id                 | integer   | not null, indexed              |
@@ -47,8 +47,8 @@ Transactions
 | created_at         | timedate  | not null                       |
 | updated_at         | timedate  | not null                       |
 
-Portfolio
-***
+# Portfolio
+
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | id          | integer   | not null, indexed |
