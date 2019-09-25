@@ -54,5 +54,6 @@
 | id          | integer   | not null, indexed |
 | user_id     | integer   | not null, indexed |
 | company_id  | integer   | not null, indexed |
+| value       | float     | not null          |
 | created_at  | timedate  | not null          |
 | updated_at  | timedate  | not null          |
