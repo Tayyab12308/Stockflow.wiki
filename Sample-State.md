@@ -20,18 +20,18 @@
     companies: {
       1: {
         id: 1,
-        name: Google,
-        ticker_symbol: GOOG
+        name: "Google",
+        ticker_symbol: "GOOG"
       },
       2: {
         id: 1,
-        name: Apple,
-        ticker_symbol: AAPL
+        name: "Apple",
+        ticker_symbol: "AAPL"
       },
       3: {
         id: 3,
-        name: Amazon,
-        ticker_symbol: AMZN
+        name: "Amazon",
+        ticker_symbol: "AMZN"
       },
     },
     watchlist: {
