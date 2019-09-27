@@ -55,8 +55,8 @@
 | created_at         | timedate  | not null                       |
 | updated_at         | timedate  | not null                       |
 
-belongs_to :portfolio, primary_key: :id, foreign_key: :portfolio_id, class_name :Portfolio
-belongs_to :company, primary_key: :id, foreign_key: :company_id, class_name :Company
+* belongs_to :portfolio, primary_key: :id, foreign_key: :portfolio_id, class_name :Portfolio
+* belongs_to :company, primary_key: :id, foreign_key: :company_id, class_name :Company
 
 # Portfolio
 
