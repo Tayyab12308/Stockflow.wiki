@@ -8,7 +8,7 @@
 
 ## Main component routes
   * `/`
-    * `Stockflow`
+    * `Splash`
   * `/user/login`
     * `SessionForm`
   * `/user/signup`
