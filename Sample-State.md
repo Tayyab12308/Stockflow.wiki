@@ -83,12 +83,14 @@
         id: 1,
         user_id: 1,
         company_ids: [2, 3],
+        transactions: [1, 2],
         value: 5500.00
       },
       2: {
         id: 2,
         user_id: 2,
         company_id: [1, 2],
+        transactions: [3],
         value: 50500.00
       },
     }
