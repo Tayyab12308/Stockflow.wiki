@@ -5,11 +5,11 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in(buy/sell stocks)
 
-# 3. Stocks (10/08/2019, 1.5 days)
+# 3. Stocks (10/06/2019, 1.5 days)
 * Get and Render Stocks 
 * Users can click on stock to see additional details
 
-# 4. Dasboard + Portfolio (10/06/2019, 2 days)
+# 4. Dasboard + Portfolio (10/08/2019, 2 days)
 * Users can view their current portfolio value
 * Users can see list of current investments
 
